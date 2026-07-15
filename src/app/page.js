@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef } from 'react';
+import Image from 'next/image';
 import Link from 'next/link';
 
 export default function HomePage() {
@@ -45,7 +46,7 @@ export default function HomePage() {
         <div className="relative z-10 text-center px-5">
           <div className="reveal active mb-4">
             <span style={{ fontFamily: 'Inter, sans-serif', fontSize: 12, fontWeight: 600, letterSpacing: '0.4em', color: '#e9c349' }}>
-              LUXURY WEDDING PHOTOGRAPHY
+              W PHOTOGRAPHY
             </span>
           </div>
           <h1

@@ -194,7 +194,7 @@ export default function ServicesPage() {
       </section>
 
       {/* Pricing Section */}
-      <section className="py-32 md:py-40" style={{ background: '#0e0e0e' }}>
+      {/* <section className="py-32 md:py-40" style={{ background: '#0e0e0e' }}>
         <div className="px-5 md:px-[80px] max-w-[1440px] mx-auto">
           <div className="text-center mb-24">
             <span style={{ fontFamily: 'Inter, sans-serif', fontSize: 12, fontWeight: 600, letterSpacing: '0.4em', color: '#e9c349', display: 'block', marginBottom: 16, textTransform: 'uppercase' }}>
@@ -273,7 +273,7 @@ export default function ServicesPage() {
             All packages are customisable. <Link href="/contact" style={{ color: '#e9c349', borderBottom: '1px solid rgba(233,195,73,0.3)' }}>Contact us</Link> for bespoke pricing.
           </p>
         </div>
-      </section>
+      </section> */}
 
       {/* Process Section */}
       <section className="px-5 md:px-[80px] max-w-[1440px] mx-auto py-32 md:py-40">

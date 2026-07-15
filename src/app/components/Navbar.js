@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useState } from 'react';
@@ -25,7 +26,7 @@ export default function Navbar() {
           className="text-[#e9c349] uppercase tracking-widest font-semibold"
           style={{ fontFamily: 'Playfair Display, serif', fontSize: 24 }}
         >
-          ROHIT STUDIO
+          <Image src={'https://res.cloudinary.com/jevid619/image/upload/v1783617975/copy_of_chatgpt_image_jul_9_2026_10_47_40_pm_pju6tj.png'} height={100} width={100}/>
         </Link>
 
         {/* Desktop links */}

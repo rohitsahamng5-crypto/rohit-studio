@@ -251,8 +251,8 @@ export default function ContactPage() {
               <p style={{ fontFamily: 'Inter, sans-serif', fontSize: 12, fontWeight: 600, letterSpacing: '0.1em', color: '#e9c349', textTransform: 'uppercase' }}>Social Channels</p>
               <div className="flex flex-col space-y-6">
                 {[
-                  { name: 'Instagram', url: settings.instagram || '#' },
-                  { name: 'Facebook', url: settings.facebook || '#' },
+                  // { name: 'Instagram', url: settings.instagram || '#' },
+                  { name: 'Facebook', url: settings.facebook || 'https://www.facebook.com/profile.php?id=100092427755843' },
                   { name: 'WhatsApp', url: settings.whatsapp ? `https://wa.me/${settings.whatsapp.replace(/[^0-9]/g, '')}` : '#' }
                 ].map((s) => (
                   <a
